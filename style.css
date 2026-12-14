@@ -18,3 +18,30 @@
 .home-hero .quick { margin-top:14px; }
 .home-hero .social { margin-top:18px; }
 @media(min-width:700px) { .home-hero .hero-image { height:390px; } }
+
+/* Correções de enquadramento e responsividade */
+.home-hero .hero-image{
+  height:clamp(280px,78vw,360px);
+  object-fit:cover;
+  object-position:center top;
+  mask-image:linear-gradient(#000 92%,transparent 100%);
+}
+.home-hero .brand-panel{
+  margin-top:-2px;
+  padding:10px 0 6px;
+  background:radial-gradient(ellipse at center,#50172e 0%,#2a101d 62%,#10090d 100%);
+}
+.home-hero .logo-image{
+  width:min(70%,260px);
+  max-width:260px;
+  margin:0 auto;
+  border-radius:7px;
+}
+.service-photo{object-position:center top}
+.portfolio img{object-position:center top}
+@media(max-width:390px){
+  .home-hero .hero-image{height:285px}
+  .home-hero .logo-image{width:min(74%,240px)}
+  .home-hero .tagline{font-size:12px}
+  .quick a{height:84px}
+}
