@@ -745,3 +745,10 @@ body.home-page { overflow-x: hidden; }
   .home-content{padding-top:54dvh!important}
   .home-brand img{max-width:min(94vw,370px)!important;max-height:18dvh!important}
 }
+
+
+/* Ícones inferiores ligeiramente maiores */
+@media (max-width:700px){
+  .home-hero .quick a span{font-size:19px!important}
+  .home-hero .social a{font-size:22px!important}
+}
