@@ -774,3 +774,9 @@ body.home-page { overflow-x: hidden; }
 @media(max-width:700px){
   .home-brand{transform:translateY(1.5dvh)!important}
 }
+
+
+/* Descer mais um pouco a logo, sem alterar arte ou dimensoes */
+@media(max-width:700px){
+  .home-brand{transform:translateY(2.5dvh)!important}
+}
