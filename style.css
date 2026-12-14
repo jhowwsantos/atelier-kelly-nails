@@ -659,3 +659,19 @@ body.home-page { overflow-x: hidden; }
   .home-hero .primary{height:4.8dvh!important;min-height:32px!important}
   .home-hero .quick a{height:4.8dvh!important;min-height:32px!important}
 }
+
+
+/* Logo size correction: noticeably larger while retaining the same placement */
+@media (max-width:700px){
+  .home-brand img{
+    max-width:min(84vw,310px)!important;
+    max-height:15dvh!important;
+    width:auto!important;height:auto!important;
+  }
+}
+@media (max-height:700px) and (max-width:700px){
+  .home-brand img{
+    max-width:min(82vw,290px)!important;
+    max-height:12dvh!important;
+  }
+}
