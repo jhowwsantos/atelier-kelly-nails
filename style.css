@@ -602,3 +602,60 @@ body.home-page { overflow-x: hidden; }
   .home-brand img{max-height:10svh!important}
   .home-hero .quick a{height:5.5svh!important;min-height:40px!important}
 }
+
+
+/* Precise phone layout: reserve the upper photo for nails, start branding on burgundy fabric */
+@media (max-width:700px){
+  .home-app,.home-hero{
+    height:100dvh!important;min-height:100dvh!important;max-height:100dvh!important;
+    overflow:hidden!important;
+  }
+  .home-hero .hero-image{
+    position:absolute!important;inset:0!important;width:100%!important;height:100%!important;
+    object-fit:cover!important;object-position:center top!important;
+  }
+  .home-content{
+    position:absolute!important;inset:0!important;height:100%!important;
+    display:flex!important;flex-direction:column!important;align-items:center!important;
+    justify-content:flex-start!important;
+    gap:clamp(2px,.45dvh,5px)!important;
+    padding:66dvh 16px max(3px,env(safe-area-inset-bottom))!important;
+    overflow:hidden!important;background:transparent!important;
+  }
+  .home-brand{flex:0 0 auto!important;width:100%!important;margin:0!important}
+  .home-brand img{
+    display:block!important;width:auto!important;height:auto!important;
+    max-width:min(68vw,230px)!important;max-height:7.5dvh!important;
+    margin:0 auto!important;object-fit:contain!important;
+  }
+  .home-hero .tagline{
+    flex:0 0 auto!important;margin:0!important;
+    font-size:clamp(9px,2.5vw,12px)!important;line-height:1.2!important;
+  }
+  .home-hero .primary{
+    flex:0 0 auto!important;width:100%!important;
+    height:5.2dvh!important;min-height:36px!important;max-height:46px!important;
+    margin:0!important;font-size:clamp(11px,3vw,14px)!important;
+  }
+  .home-hero .quick{
+    flex:0 0 auto!important;width:100%!important;margin:0!important;
+    gap:4px!important;
+  }
+  .home-hero .quick a{
+    height:5.3dvh!important;min-height:36px!important;max-height:46px!important;
+    border-radius:12px!important;font-size:clamp(9px,2.6vw,12px)!important;
+    gap:1px!important;
+  }
+  .home-hero .quick a span{font-size:17px!important}
+  .home-hero .social{
+    flex:0 0 auto!important;margin:0!important;gap:16px!important;
+  }
+  .home-hero .social a{font-size:20px!important;line-height:1!important}
+}
+@media(max-height:700px) and (max-width:700px){
+  .home-content{padding-top:64dvh!important;gap:2px!important}
+  .home-brand img{max-height:6.5dvh!important}
+  .home-hero .tagline{font-size:9px!important}
+  .home-hero .primary{height:4.8dvh!important;min-height:32px!important}
+  .home-hero .quick a{height:4.8dvh!important;min-height:32px!important}
+}
