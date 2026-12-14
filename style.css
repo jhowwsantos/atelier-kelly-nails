@@ -625,7 +625,7 @@ body.home-page { overflow-x: hidden; }
   .home-brand{flex:0 0 auto!important;width:100%!important;margin:0!important}
   .home-brand img{
     display:block!important;width:auto!important;height:auto!important;
-    max-width:min(68vw,230px)!important;max-height:7.5dvh!important;
+    max-width:min(74vw,250px)!important;max-height:8.2dvh!important;
     margin:0 auto!important;object-fit:contain!important;
   }
   .home-hero .tagline{
@@ -654,7 +654,7 @@ body.home-page { overflow-x: hidden; }
 }
 @media(max-height:700px) and (max-width:700px){
   .home-content{padding-top:64dvh!important;gap:2px!important}
-  .home-brand img{max-height:6.5dvh!important}
+  .home-brand img{max-height:7.1dvh!important;max-width:min(74vw,250px)!important}
   .home-hero .tagline{font-size:9px!important}
   .home-hero .primary{height:4.8dvh!important;min-height:32px!important}
   .home-hero .quick a{height:4.8dvh!important;min-height:32px!important}
