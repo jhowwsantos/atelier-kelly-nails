@@ -45,3 +45,21 @@
   .home-hero .tagline{font-size:12px}
   .quick a{height:84px}
 }
+
+/* Miniaturas horizontais para evitar a faixa danificada da foto-fonte */
+.service-photo{
+  width:108px;
+  height:82px;
+  flex:0 0 108px;
+  object-fit:cover;
+  object-position:center top;
+}
+.portfolio img{
+  height:120px;
+  object-fit:cover;
+  object-position:center top;
+}
+@media(max-width:390px){
+  .service-photo{width:96px;height:76px;flex-basis:96px}
+  .portfolio img{height:112px}
+}
