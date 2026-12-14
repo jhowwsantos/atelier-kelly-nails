@@ -139,3 +139,11 @@
 }
 .home-hero .brand-panel{display:none!important}
 .home-hero .tagline{margin:18px auto 20px}
+
+
+/* Revisao solicitada: capa apenas com a foto das unhas, sem qualquer elemento de logotipo */
+.home-hero .brand-panel,
+.home-hero .logo-image,
+.home-hero .brand-mini,
+.home-hero .subtitle { display:none !important; }
+.home-hero .hero-image { aspect-ratio:9 / 16; height:auto; max-height:none; object-fit:cover; object-position:center center; mask-image:none; }
