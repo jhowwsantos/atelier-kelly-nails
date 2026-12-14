@@ -795,3 +795,15 @@ body.home-page { overflow-x: hidden; }
 .home-hero .quick a .quick-icon{display:flex!important;align-items:center!important;justify-content:center!important;width:38px!important;height:38px!important;margin:0 auto 2px!important;color:#ef9abb!important;line-height:1!important}
 .home-hero .quick a .quick-icon svg{display:block!important;width:100%!important;height:100%!important;fill:none!important;stroke:currentColor!important;stroke-width:2.6!important;stroke-linecap:round!important;stroke-linejoin:round!important}
 @media(max-width:700px){.home-hero .quick a .quick-icon{width:30px!important;height:30px!important;margin-bottom:1px!important}}
+
+
+/* Ajuste de encaixe dos atalhos: ícone e legenda sempre dentro da própria caixa */
+.home-hero .quick{align-items:stretch!important;grid-auto-rows:auto!important}
+.home-hero .quick a{display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:center!important;gap:1px!important;min-width:0!important;min-height:50px!important;height:clamp(50px,6dvh,58px)!important;padding:3px 4px!important;overflow:hidden!important;line-height:1.05!important}
+.home-hero .quick a .quick-icon{display:flex!important;flex:0 0 21px!important;width:21px!important;height:21px!important;min-height:21px!important;margin:0 auto!important}
+.home-hero .quick a .quick-icon svg{width:21px!important;height:21px!important;max-width:21px!important;max-height:21px!important;stroke-width:2.2!important}
+.home-hero .quick a{font-size:clamp(10px,2.7vw,12px)!important;white-space:nowrap!important}
+@media(max-height:740px) and (max-width:700px){
+ .home-hero .quick a{height:50px!important;min-height:50px!important}
+ .home-hero .quick a .quick-icon,.home-hero .quick a .quick-icon svg{width:19px!important;height:19px!important;min-height:19px!important;flex-basis:19px!important}
+}
