@@ -312,3 +312,26 @@ body.home-page { overflow-x: hidden; }
   .home-hero .quick a { height: 50px; }
   .home-hero .social { margin-top: 5px; }
 }
+
+
+/* HOME MATCH REFERENCE — layout da primeira tela */
+.home-page{background:#160910}
+.home-app{width:min(100%,520px);max-width:520px;min-height:100svh;height:auto;margin:0 auto;background:#10080d}
+.home-hero{position:relative;display:block;width:100%;height:auto;min-height:0;aspect-ratio:9/19.4;overflow:hidden;padding:0;background:#10080d}
+.home-hero .hero-image{position:absolute!important;inset:0;width:100%!important;height:100%!important;max-height:none!important;margin:0!important;object-fit:cover!important;object-position:center 20%!important;mask-image:none!important}
+.home-overlay{position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(8,4,7,.02) 0%,rgba(8,4,7,.02) 33%,rgba(8,4,7,.40) 48%,rgba(8,4,7,.94) 73%,#10080d 100%);pointer-events:none}
+.home-content{position:absolute;z-index:2;left:0;right:0;bottom:0;width:100%;max-width:none;margin:0;padding:0 18px max(18px,env(safe-area-inset-bottom));display:flex;flex-direction:column;align-items:stretch}
+.home-brand{display:flex;justify-content:center;margin:0 auto 8px;width:100%}
+.home-brand img{display:block;width:min(88%,360px);height:auto;max-height:145px;object-fit:contain;object-position:center;mix-blend-mode:screen}
+.home-hero .tagline{margin:0 auto 17px;font-size:clamp(11px,3vw,14px);line-height:1.75;color:#fff8fb;text-shadow:0 2px 8px #000;text-align:center}
+.home-hero .tagline span{color:#f49abb}
+.home-hero .primary{min-height:58px;width:100%;max-width:none;margin:0 auto;border-radius:32px;font-size:16px;gap:10px}
+.calendar-symbol{font-size:23px}
+.home-hero .quick{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:16px auto 0;width:100%}
+.home-hero .quick a{height:76px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;border:1px solid #59414b;border-radius:20px;background:rgba(20,15,18,.88);color:#fff8fb;font-size:13px;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.home-hero .quick a span{font-size:25px;line-height:1;color:#f39abc}
+.home-hero .social{display:flex;justify-content:center;gap:24px;margin:14px 0 0}
+.home-hero .social a{font-size:28px;color:#fff0f6}
+.home-topbar{display:none}
+@media(min-width:700px){body.home-page{padding:20px 0;background:radial-gradient(ellipse at top,#664456,#080708 65%)}.home-app{border-radius:26px;overflow:hidden}.home-hero{border-radius:26px}.home-content{padding-bottom:22px}}
+@media(max-height:760px) and (max-width:699px){.home-hero{aspect-ratio:9/20}.home-brand img{max-height:112px}.home-hero .tagline{margin-bottom:10px}.home-hero .primary{min-height:48px}.home-hero .quick{margin-top:10px}.home-hero .quick a{height:60px}.home-hero .social{margin-top:8px}}
