@@ -1,0 +1,8 @@
+FOTO DE DESTAQUE DO SITE
+
+Salve a foto que deseja usar com este nome exato: unhas-destaque.jpg
+Coloque o arquivo nesta pasta images/ (ao lado deste arquivo de instrucoes).
+O caminho final precisa ser: images/unhas-destaque.jpg
+
+Formato recomendado: JPG/JPEG. Prefira uma foto vertical, em boa resolucao, mostrando as unhas em destaque.
+Depois de enviar o arquivo para esta pasta no GitHub, o site carregara a foto automaticamente. Nao altere o nome do arquivo.
