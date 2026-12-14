@@ -759,3 +759,12 @@ body.home-page { overflow-x: hidden; }
 .home-hero .social .social-icon svg{display:block;width:100%;height:100%;overflow:visible}
 .home-hero .social .social-icon:active{transform:scale(.94)}
 @media(max-width:700px){.home-hero .social .social-icon{width:32px;height:32px}}
+
+
+/* Garantir que Instagram e TikTok fiquem visíveis no rodapé da capa */
+@media(max-width:700px){
+  .home-content{padding-top:51dvh!important;gap:clamp(2px,.25dvh,3px)!important}
+  .home-hero .social{display:flex!important;visibility:visible!important;opacity:1!important;position:relative!important;z-index:5!important;min-height:32px!important;flex:0 0 32px!important;margin:2px 0 0!important}
+  .home-hero .social .social-icon{display:flex!important;visibility:visible!important;opacity:1!important;width:34px!important;height:34px!important}
+  .home-hero .social .social-icon svg{display:block!important;width:100%!important;height:100%!important}
+}
