@@ -768,3 +768,9 @@ body.home-page { overflow-x: hidden; }
   .home-hero .social .social-icon{display:flex!important;visibility:visible!important;opacity:1!important;width:34px!important;height:34px!important}
   .home-hero .social .social-icon svg{display:block!important;width:100%!important;height:100%!important}
 }
+
+
+/* Apenas reposicionar a logo um pouco para baixo; manter imagem e tamanho intactos */
+@media(max-width:700px){
+  .home-brand{transform:translateY(1.5dvh)!important}
+}
