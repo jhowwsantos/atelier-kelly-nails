@@ -147,3 +147,37 @@
 .home-hero .brand-mini,
 .home-hero .subtitle { display:none !important; }
 .home-hero .hero-image { aspect-ratio:9 / 16; height:auto; max-height:none; object-fit:cover; object-position:center center; mask-image:none; }
+
+
+/* HOME HERO REBUILD — one full-screen background with controls layered above it */
+html, body.home-page { min-height:100%; height:100%; margin:0; }
+body.home-page { overflow-x:hidden; background:#160910; }
+.home-app { position:relative; width:100%; max-width:none; min-height:100svh; height:100svh; margin:0; overflow:hidden; background:#160910; }
+.home-topbar { position:absolute; z-index:5; top:0; left:0; right:0; width:100%; height:68px; padding:env(safe-area-inset-top) 22px 0; border:0; background:linear-gradient(180deg,rgba(8,5,7,.62),transparent); justify-content:flex-end; }
+.home-topbar .topbar-spacer { flex:1; }
+.home-topbar .back { color:#ffe5ef; font-size:14px; font-weight:600; text-shadow:0 2px 8px #000; }
+.home-hero { position:relative; isolation:isolate; display:flex; align-items:stretch; justify-content:flex-end; width:100%; height:100%; min-height:100svh; margin:0; padding:0; overflow:hidden; text-align:center; background:#260d1b; }
+.home-hero .hero-image { position:absolute !important; z-index:0; inset:0; display:block; width:100% !important; height:100% !important; max-height:none !important; margin:0 !important; aspect-ratio:auto !important; object-fit:cover !important; object-position:center center !important; border:0; border-radius:0; mask-image:none !important; }
+.home-overlay { position:absolute; z-index:1; inset:0; pointer-events:none; background:linear-gradient(180deg,rgba(12,5,9,.08) 0%,rgba(12,5,9,0) 42%,rgba(17,5,12,.34) 65%,rgba(12,5,9,.88) 100%); }
+.home-content { position:relative; z-index:2; display:flex; flex-direction:column; justify-content:flex-end; width:min(100%,680px); margin:0 auto; padding:0 22px max(24px,env(safe-area-inset-bottom)); }
+.home-hero .tagline { margin:0 auto 16px; color:#fff8fb; font-size:clamp(12px,3.3vw,15px); line-height:1.8; text-shadow:0 2px 8px #160710; }
+.home-hero .tagline span { color:#ffd3e3; }
+.home-hero .primary { min-height:58px; margin:0 auto; width:100%; max-width:560px; box-shadow:0 8px 28px #0007; }
+.home-hero .quick { width:100%; max-width:560px; margin:14px auto 0; gap:10px; }
+.home-hero .quick a { height:76px; border-color:#ffffff45; background:rgba(22,12,18,.72); backdrop-filter:blur(10px); -webkit-backdrop-filter:blur(10px); }
+.home-hero .social { margin:15px 0 0; }
+.home-hero .social a { color:#ffe0eb; text-shadow:0 2px 8px #000; }
+@media (min-width:700px) {
+  .home-app { min-height:100vh; height:100vh; background:radial-gradient(ellipse at center,#4a1b30,#160910 75%); }
+  .home-hero { min-height:100vh; height:100vh; }
+  .home-hero .hero-image { width:100% !important; height:100% !important; object-fit:contain !important; }
+  .home-overlay { background:linear-gradient(180deg,rgba(12,5,9,.12),transparent 42%,rgba(12,5,9,.72)); }
+  .home-content { padding-bottom:32px; }
+}
+@media (max-height:700px) and (max-width:699px) {
+  .home-content { padding-bottom:max(12px,env(safe-area-inset-bottom)); }
+  .home-hero .tagline { margin-bottom:9px; }
+  .home-hero .quick { margin-top:9px; }
+  .home-hero .quick a { height:62px; }
+  .home-hero .social { margin-top:8px; }
+}
