@@ -548,3 +548,57 @@ body.home-page { overflow-x: hidden; }
   .home-brand img{max-height:17svh!important}
   .home-hero .quick a{height:7svh!important;min-height:46px!important}
 }
+
+
+/* FINAL MOBILE COMPOSITION: keep the nail art clear; place the brand block on the burgundy fabric */
+@media (max-width:700px){
+  .home-hero{
+    height:100svh!important;min-height:100svh!important;max-height:100svh!important;
+    overflow:hidden!important;
+  }
+  .home-hero .hero-image{
+    object-position:center top!important;
+    object-fit:cover!important;
+  }
+  .home-content{
+    justify-content:flex-end!important;
+    align-items:center!important;
+    gap:clamp(3px,.65svh,7px)!important;
+    padding:0 18px max(12px,env(safe-area-inset-bottom))!important;
+    overflow:hidden!important;
+  }
+  .home-brand{
+    margin:0!important;width:100%!important;
+    flex:0 0 auto!important;
+  }
+  .home-brand img{
+    width:auto!important;
+    max-width:min(72vw,260px)!important;
+    max-height:clamp(76px,13svh,112px)!important;
+  }
+  .home-hero .tagline{
+    font-size:clamp(10px,2.7vw,13px)!important;
+    line-height:1.3!important;margin:0!important;
+  }
+  .home-hero .primary{
+    height:clamp(42px,6svh,50px)!important;
+    min-height:clamp(42px,6svh,50px)!important;
+    font-size:clamp(12px,3.2vw,15px)!important;
+  }
+  .home-hero .quick{
+    margin:0!important;gap:6px!important;
+  }
+  .home-hero .quick a{
+    height:clamp(43px,6.5svh,54px)!important;
+    min-height:0!important;border-radius:13px!important;
+    font-size:clamp(10px,2.8vw,13px)!important;
+  }
+  .home-hero .quick a span{font-size:19px!important}
+  .home-hero .social{margin:0!important;gap:18px!important}
+  .home-hero .social a{font-size:22px!important}
+}
+@media(max-height:740px) and (max-width:700px){
+  .home-content{gap:3px!important;padding-bottom:4px!important}
+  .home-brand img{max-height:10svh!important}
+  .home-hero .quick a{height:5.5svh!important;min-height:40px!important}
+}
