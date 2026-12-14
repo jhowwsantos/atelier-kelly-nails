@@ -780,3 +780,12 @@ body.home-page { overflow-x: hidden; }
 @media(max-width:700px){
   .home-brand{transform:translateY(2.5dvh)!important}
 }
+
+
+/* Corrigir sobreposição abaixo da logo: preservar a posição da logo e espaçar os elementos seguintes */
+@media(max-width:700px){
+  .home-hero .tagline{margin-top:2dvh!important;flex:0 0 auto!important}
+  .home-hero .primary{margin-top:0!important}
+  .home-hero .quick{margin-top:0!important}
+  .home-hero .social{margin-top:0!important}
+}
