@@ -115,3 +115,27 @@
   .home-hero .brand-panel{margin-top:-48px}
   .home-hero .logo-image{width:min(70%,235px)}
 }
+
+
+/* Capa provisória para aprovação: somente a foto vertical, sem logotipo */
+.home-hero{
+  min-height:0;
+  padding:0 20px 30px;
+  background:linear-gradient(180deg,#080708 0%,#210d17 100%);
+}
+.home-hero .hero-image{
+  display:block;
+  position:static;
+  width:calc(100% + 40px);
+  height:auto;
+  aspect-ratio:9 / 16;
+  max-height:none;
+  margin:0 -20px;
+  object-fit:cover;
+  object-position:center center;
+  mask-image:none;
+  border:0;
+  border-radius:0;
+}
+.home-hero .brand-panel{display:none!important}
+.home-hero .tagline{margin:18px auto 20px}
