@@ -675,3 +675,42 @@ body.home-page { overflow-x: hidden; }
     max-height:12dvh!important;
   }
 }
+
+
+/* Final iPhone balance: logo directly below nail tips, enlarged, with all controls visible */
+@media (max-width:700px){
+  .home-content{
+    justify-content:flex-start!important;
+    padding:62dvh 14px max(4px,env(safe-area-inset-bottom))!important;
+    gap:clamp(2px,.35dvh,4px)!important;
+  }
+  .home-brand{width:100%!important;margin:0!important;flex:0 0 auto!important}
+  .home-brand img{
+    width:auto!important;height:auto!important;
+    max-width:min(88vw,340px)!important;
+    max-height:16dvh!important;
+    object-fit:contain!important;
+  }
+  .home-hero .tagline{
+    font-size:clamp(9px,2.4vw,12px)!important;
+    line-height:1.15!important;margin:0!important;
+  }
+  .home-hero .primary{
+    height:4.6dvh!important;min-height:32px!important;max-height:42px!important;
+    margin:0!important;font-size:clamp(10px,2.9vw,13px)!important;
+  }
+  .home-hero .quick{gap:3px!important;margin:0!important}
+  .home-hero .quick a{
+    height:4.6dvh!important;min-height:32px!important;max-height:42px!important;
+    border-radius:11px!important;font-size:clamp(9px,2.5vw,12px)!important;
+  }
+  .home-hero .quick a span{font-size:16px!important}
+  .home-hero .social{margin:0!important;gap:15px!important}
+  .home-hero .social a{font-size:19px!important;line-height:1!important}
+}
+@media (max-height:740px) and (max-width:700px){
+  .home-content{padding-top:60dvh!important;gap:2px!important}
+  .home-brand img{max-height:14dvh!important;max-width:min(86vw,310px)!important}
+  .home-hero .primary{height:4.2dvh!important;min-height:30px!important}
+  .home-hero .quick a{height:4.2dvh!important;min-height:30px!important}
+}
