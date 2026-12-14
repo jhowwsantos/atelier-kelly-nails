@@ -459,3 +459,26 @@ body.home-page { overflow-x: hidden; }
 .home-hero .primary{max-width:480px!important}
 .home-hero .quick{max-width:480px!important}
 .home-hero .social{margin-top:18px!important}
+
+
+/* Ajuste fino da capa mobile: logo maior e na área de tecido vinho */
+@media (max-width: 700px){
+  .home-hero{
+    height:118svh!important;
+    min-height:118svh!important;
+    overflow:visible!important;
+  }
+  .home-content{
+    justify-content:flex-start!important;
+    padding-top:48svh!important;
+    padding-bottom:42px!important;
+  }
+  .home-brand{
+    width:100%!important;
+    margin:0 auto 22px!important;
+  }
+  .home-brand img{
+    width:min(82%,330px)!important;
+    max-height:260px!important;
+  }
+}
