@@ -482,3 +482,69 @@ body.home-page { overflow-x: hidden; }
     max-height:260px!important;
   }
 }
+
+
+/* MOBILE FIT: keep every homepage element inside the visible phone screen */
+@media (max-width: 700px){
+  html, body.home-page{min-height:100%;height:100%;overflow:hidden!important}
+  body.home-page{margin:0!important}
+  .home-app{height:100svh!important;min-height:100svh!important;max-height:100svh!important;overflow:hidden!important}
+  .home-hero{
+    position:relative!important;
+    display:block!important;
+    height:100svh!important;
+    min-height:100svh!important;
+    max-height:100svh!important;
+    overflow:hidden!important;
+    padding:0!important;
+  }
+  .home-hero .hero-image{
+    position:absolute!important;inset:0!important;
+    width:100%!important;height:100%!important;
+    object-fit:cover!important;object-position:center center!important;
+  }
+  .home-overlay{position:absolute!important;inset:0!important;display:block!important}
+  .home-content{
+    position:absolute!important;inset:0!important;
+    width:100%!important;max-width:560px!important;height:100%!important;
+    margin:0 auto!important;
+    display:flex!important;flex-direction:column!important;
+    align-items:center!important;justify-content:center!important;
+    gap:clamp(5px,1.1svh,11px)!important;
+    padding: max(8px,env(safe-area-inset-top)) 18px max(10px,env(safe-area-inset-bottom))!important;
+    overflow:hidden!important;background:transparent!important;
+  }
+  .home-brand{width:100%!important;margin:0!important;flex:0 1 auto!important}
+  .home-brand img{
+    width:auto!important;height:auto!important;
+    max-width:min(78vw,300px)!important;
+    max-height:clamp(105px,21svh,175px)!important;
+    object-fit:contain!important;
+  }
+  .home-hero .tagline{
+    margin:0!important;font-size:clamp(11px,2.9vw,14px)!important;
+    line-height:1.45!important;flex:0 0 auto!important;
+  }
+  .home-hero .primary{
+    min-height:clamp(46px,7svh,58px)!important;
+    height:clamp(46px,7svh,58px)!important;
+    margin:0!important;font-size:clamp(13px,3.5vw,16px)!important;
+    flex:0 0 auto!important;
+  }
+  .home-hero .quick{
+    width:100%!important;margin:0!important;gap:clamp(6px,1.1svh,10px)!important;
+    flex:0 0 auto!important;
+  }
+  .home-hero .quick a{
+    height:clamp(54px,9svh,72px)!important;
+    border-radius:16px!important;font-size:clamp(11px,3vw,14px)!important;
+  }
+  .home-hero .quick a span{font-size:clamp(19px,5vw,25px)!important}
+  .home-hero .social{margin:0!important;gap:22px!important;flex:0 0 auto!important}
+  .home-hero .social a{font-size:clamp(21px,6vw,27px)!important}
+}
+@media (max-height: 720px) and (max-width: 700px){
+  .home-content{gap:4px!important;padding-top:4px!important;padding-bottom:4px!important}
+  .home-brand img{max-height:17svh!important}
+  .home-hero .quick a{height:7svh!important;min-height:46px!important}
+}
