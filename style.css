@@ -807,3 +807,30 @@ body.home-page { overflow-x: hidden; }
  .home-hero .quick a{height:50px!important;min-height:50px!important}
  .home-hero .quick a .quick-icon,.home-hero .quick a .quick-icon svg{width:19px!important;height:19px!important;min-height:19px!important;flex-basis:19px!important}
 }
+
+
+/* FIX FUNCIONAL: liberar a rolagem vertical sem alterar o layout visual existente */
+html, body.home-page {
+  height: auto !important;
+  min-height: 100% !important;
+  overflow-x: hidden !important;
+  overflow-y: auto !important;
+  -webkit-overflow-scrolling: touch;
+  touch-action: pan-y;
+}
+body.home-page {
+  position: relative;
+}
+.home-app {
+  height: auto !important;
+  min-height: 100svh !important;
+  max-height: none !important;
+  overflow: visible !important;
+}
+.home-hero {
+  max-height: none !important;
+  overflow: visible !important;
+}
+.home-content {
+  overflow: visible !important;
+}
