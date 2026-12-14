@@ -789,3 +789,9 @@ body.home-page { overflow-x: hidden; }
   .home-hero .quick{margin-top:0!important}
   .home-hero .social{margin-top:0!important}
 }
+
+
+/* Ícones dos atalhos no estilo fino e elegante da referência */
+.home-hero .quick a .quick-icon{display:flex!important;align-items:center!important;justify-content:center!important;width:38px!important;height:38px!important;margin:0 auto 2px!important;color:#ef9abb!important;line-height:1!important}
+.home-hero .quick a .quick-icon svg{display:block!important;width:100%!important;height:100%!important;fill:none!important;stroke:currentColor!important;stroke-width:2.6!important;stroke-linecap:round!important;stroke-linejoin:round!important}
+@media(max-width:700px){.home-hero .quick a .quick-icon{width:30px!important;height:30px!important;margin-bottom:1px!important}}
