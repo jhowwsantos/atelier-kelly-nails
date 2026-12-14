@@ -714,3 +714,23 @@ body.home-page { overflow-x: hidden; }
   .home-hero .primary{height:4.2dvh!important;min-height:30px!important}
   .home-hero .quick a{height:4.2dvh!important;min-height:30px!important}
 }
+
+
+/* Logo closer to the nail tips and larger, without covering the nail photo */
+@media (max-width:700px){
+  .home-content{
+    padding-top:59dvh!important;
+    gap:clamp(2px,.3dvh,4px)!important;
+  }
+  .home-brand img{
+    max-width:min(94vw,370px)!important;
+    max-height:18dvh!important;
+  }
+}
+@media (max-height:740px) and (max-width:700px){
+  .home-content{padding-top:57dvh!important}
+  .home-brand img{
+    max-width:min(92vw,350px)!important;
+    max-height:16dvh!important;
+  }
+}
